@@ -1,0 +1,9 @@
+The libraries required for this project include:
+
+%matplotlib inline
+
+import : (csv, os, io, copy)
+import : (numpy) as np
+import : (matplotlib.pyplot) as plt
+
+
